@@ -228,7 +228,8 @@ int post(const String& url, const String& body, bool token) {
 String piUrl(const char* path) { return String("http://") + PI_HOST + ":" + PI_PORT + path; }
 
 bool sendAlarm() {
-  String body = "{\"source\":\"ESP32\",\"reason\":\"" + alarmReason + "\"}";
+  String body = "{\"source\":\"ESP32\",\"reason\":\"" + alarmReason + "\",\"test\":" +
+                (alarmReason.startsWith("Testalarm") ? "true" : "false") + "}";
   int code = post(piUrl("/alarm"), body, true);
   lastResult = "Pi: " + String(code);
   if (code == 200 || code == 409) return true;                // 409 = Alarmwache am Pi ausgeschaltet

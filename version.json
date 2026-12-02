@@ -1,7 +1,7 @@
 {
-  "version": "8.4.0",
-  "size": 2349285,
-  "sha256": "53392df2f9f6ef96fcaae99e7471887ae3ba87d51f44d8dca6149eb7daa249a4",
+  "version": "8.5.0",
+  "size": 2366532,
+  "sha256": "e22ee68ea691224c4a827bf8cae754824f941da8b0170e7cb44349fbdbf973e2",
   "teensy_firmware": "1.5.1",
   "app": "1.12"
 }
